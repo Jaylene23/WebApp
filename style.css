@@ -9,13 +9,13 @@
         padding: 4px 8px;
         border: none;
         border-radius: 4px;
-        background-color: #4CAF50;
+        background-color: #2c552d;
         color: white;
         cursor: pointer;
 }
 
 #to-do-list button:hover {
-        background-color: #45a049;
+        background-color: #263c27;
 }
 
 input[type="text"] {
