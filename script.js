@@ -12,7 +12,8 @@ let currentItem = null;
                 alert("Hello there, " + name + "! Welcome:)!");
                 console.log("Name: " + name + " | Timestamp: " + timestamp);
             }
-         }
+        
+        }
 function listInputs() {
      let list = document.getElementById("Todo");
      let inputValue = list.value;
