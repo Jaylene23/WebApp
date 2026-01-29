@@ -38,6 +38,7 @@ function listInputs() {
      let text = document.createElement("span");
      text.textContent = inputValue;
      
+     
     //This is for edit button 
     let Ebtn = document.createElement("button");
     Ebtn.textContent = "Edit";
