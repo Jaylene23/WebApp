@@ -49,7 +49,7 @@ function listInputs() {
          console.log("User clicked EDIT on task: '" + text.textContent + "' | Timestamp: " + new Date());
     };
 
-    
+
     //This is for the delete button
     let Dbtn = document.createElement('button');
     Dbtn.textContent = "Delete";
