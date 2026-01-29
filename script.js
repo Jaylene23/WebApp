@@ -38,7 +38,7 @@ function listInputs() {
      let text = document.createElement("span");
      text.textContent = inputValue;
      
-     
+
     //This is for edit button 
     let Ebtn = document.createElement("button");
     Ebtn.textContent = "Edit";
@@ -49,6 +49,7 @@ function listInputs() {
          console.log("User clicked EDIT on task: '" + text.textContent + "' | Timestamp: " + new Date());
     };
 
+    
     //This is for the delete button
     let Dbtn = document.createElement('button');
     Dbtn.textContent = "Delete";
